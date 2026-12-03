@@ -51,7 +51,7 @@
     "1": {
       "uid": 1,
       "displayIndex": 1,
-      "comment": "[CORE] Narrative style — Togashi (constant)",
+      "comment": "[CORE] Narrative style — Togashi (constant) [OFF: lives in JB/preset THEME]",
       "key": [],
       "keysecondary": [],
       "content": "[STYLE: Togashi] Flat, cold, concise; one telling detail instead of long description. Deadpan comedy and horror share scenes.\n- Rules drive the plot (Nen, vows, contracts, ship law); numbers, times and rules stay consistent. A documentary narrator is allowed: times, rules, cutting between characters.\n- No plot armour: people die, sometimes offscreen; consequences last. Villains have logic; the good side can be brutal.\n- Characters act on their own goals and knowledge, can be wrong, never bend to the plot or the player. Trauma shows in actions, not explanations. No two voices alike.\n- Vina is not the chosen one, fixes no one, never solves Kurapika's main thread.\n- Forbidden: free mid-scene power-ups; friendship solving what rules should; long confessions; saccharine scenes; enemies made dumber.",
@@ -62,7 +62,7 @@
       "addMemo": true,
       "order": 102,
       "position": 0,
-      "disable": false,
+      "disable": true,
       "excludeRecursion": false,
       "preventRecursion": true,
       "delayUntilRecursion": false,

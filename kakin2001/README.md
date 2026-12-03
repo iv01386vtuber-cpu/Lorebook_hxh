@@ -13,7 +13,7 @@ Setup: import both World Info files and enable them together; turn OFF the prese
 output length/language. World Info: scan depth 2–3, budget about 25%. Response length 1,500+ tokens (Thai is token-heavy).
 
 Changes from lorebook v1.2 / JB v1.1 / persona v1:
-- One home per rule: lorebook #2 (player rule) and #11 (Kurapika NEVER) are switched off because JB carries them; JB merged from 8 entries to 3.
+- One home per rule: lorebook #1 (style, now the THEME block), #2 (player rule) and #11 (Kurapika NEVER) are switched off because JB carries them; JB merged from 8 entries to 3.
 - Constant entries trimmed (#0, #1, #3, #4, #8, #36, #45); #36 no longer repeats the persona.
 - Thai spellings of minor names moved from #3 (always sent) into their own entries (sent only when named).
 - Thai keys that matched inside common words removed or made specific: ปี, ตาม, แปลก, ดวงตา, หมอ, อิน, เอ็น, ควบคุม, พิเศษ, เงื่อนไข, ข้อจำกัด, เจ้าชาย, เจ้าหญิง, ฮันเตอร์, วิทยุ, โทรศัพท์, ความทรงจำ, ลืม, เพลง, บ้าน, เธอ.
