@@ -5,6 +5,7 @@
 | `HxH_Kakin2001_JB_v1_2.json` | World Info: the rules (3 constant entries, system role, depth 0–1, ignore budget) |
 | `HxH_Kakin2001_Vina_lorebook_v1_3.json` | World Info: canon and AU data (English; Thai keys) |
 | `Vina_Persona_Kakin2001_v1_1.txt` | Paste into Persona Description |
+| `Black_Whale_Kakin2001_card.json` | Character card (narrator); import via Characters → Import |
 
 Setup: import both World Info files and enable them together; turn OFF the preset's
 `HxH Fiction Contract (JB)` prompt and any preset prompt that sets a 1999 date or a different
